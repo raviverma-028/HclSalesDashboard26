@@ -1,0 +1,27 @@
+{
+  "final_row_count": 7000,
+  "total_sales": 76731189.27,
+  "total_cost": 51603306.61,
+  "total_profit": 25127882.66,
+  "profit_margin_pct": 32.75,
+  "total_units": 21068,
+  "avg_order_value": 10961.6,
+  "return_rate_pct": 12.57,
+  "audit_summary": {
+    "raw_rows": 7084,
+    "raw_columns": 24,
+    "dirty_region_variants_before": 12,
+    "dirty_gender_variants_before": 8,
+    "non_iso_order_dates_fixed": 483,
+    "duplicate_txns_removed": 84,
+    "invalid_or_null_discounts_recovered": 76,
+    "out_of_range_ages_fixed": 6,
+    "null_ages_imputed": 140,
+    "extreme_income_outliers_fixed": 9,
+    "null_income_imputed": 245,
+    "delivery_before_order_fixed": 15,
+    "null_delivery_dates_imputed": 105,
+    "null_ratings_imputed": 420,
+    "null_satisfaction_labeled": 175
+  }
+}

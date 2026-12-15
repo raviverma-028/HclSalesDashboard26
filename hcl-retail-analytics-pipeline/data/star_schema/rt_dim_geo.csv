@@ -1,0 +1,49 @@
+GEO_KEY,CITY,STATE,REGION
+1,Bhagalpur,Bihar,East
+2,Gaya,Bihar,East
+3,Patna,Bihar,East
+4,Dhanbad,Jharkhand,East
+5,Jamshedpur,Jharkhand,East
+6,Ranchi,Jharkhand,East
+7,Bhubaneswar,Odisha,East
+8,Cuttack,Odisha,East
+9,Rourkela,Odisha,East
+10,Durgapur,West Bengal,East
+11,Howrah,West Bengal,East
+12,Kolkata,West Bengal,East
+13,Dwarka,Delhi,North
+14,New Delhi,Delhi,North
+15,Rohini,Delhi,North
+16,Faridabad,Haryana,North
+17,Gurugram,Haryana,North
+18,Panipat,Haryana,North
+19,Amritsar,Punjab,North
+20,Jalandhar,Punjab,North
+21,Ludhiana,Punjab,North
+22,Kanpur,Uttar Pradesh,North
+23,Lucknow,Uttar Pradesh,North
+24,Noida,Uttar Pradesh,North
+25,Guntur,Andhra Pradesh,South
+26,Vijayawada,Andhra Pradesh,South
+27,Visakhapatnam,Andhra Pradesh,South
+28,Bengaluru,Karnataka,South
+29,Hubli,Karnataka,South
+30,Mysuru,Karnataka,South
+31,Kochi,Kerala,South
+32,Kozhikode,Kerala,South
+33,Thiruvananthapuram,Kerala,South
+34,Chennai,Tamil Nadu,South
+35,Coimbatore,Tamil Nadu,South
+36,Madurai,Tamil Nadu,South
+37,Margao,Goa,West
+38,Panaji,Goa,West
+39,Vasco da Gama,Goa,West
+40,Ahmedabad,Gujarat,West
+41,Surat,Gujarat,West
+42,Vadodara,Gujarat,West
+43,Mumbai,Maharashtra,West
+44,Nagpur,Maharashtra,West
+45,Pune,Maharashtra,West
+46,Jaipur,Rajasthan,West
+47,Jodhpur,Rajasthan,West
+48,Udaipur,Rajasthan,West
